@@ -1,0 +1,54 @@
+# ==========================================
+# Environment Variables & Secrets (CRITICAL)
+# ==========================================
+*.env
+*.env.*
+!.env.example
+*.pem
+*.key
+
+# Azure Functions & Serverless Secrets
+backend/local.settings.json
+local.settings.json
+bin/
+obj/
+
+# ==========================================
+# Dependencies
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Build & Output Directories
+# ==========================================
+dist/
+dist-ssr/
+build/
+out/
+*.local
+
+# ==========================================
+# Logs & Databases
+# ==========================================
+logs/
+*.log
+*.sqlite
+*.db
+
+# ==========================================
+# Editor & OS Artifacts
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.DS_Store
+Thumbs.db
